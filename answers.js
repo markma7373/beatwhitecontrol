@@ -346,9 +346,21 @@ const answers = [
     ],
   },
   {
+    code: 'A4_10',
+    hashes: [
+      'ca9801a4299f2a627bc21abcbf8ae18da3c0550de5a7aca86097ad4f7dbf006c',
+    ],
+  },
+  {
     code: 'A11_7',
     hashes: [
       'd26ebac238e925544d7ec5da97f74f9b5ee119e96a89a4678272d86aa796003f',
+    ],
+  },
+  {
+    code: 'A11_9',
+    hashes: [
+      '84b88f4471255c45e8b9ec1510f8aab1bfa2f69a74ba8db995b25b6491fae5b1',
     ],
   },
 ];
