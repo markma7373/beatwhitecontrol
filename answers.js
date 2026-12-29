@@ -201,6 +201,12 @@ const answers = [
     ],
   },
   {
+    code: 'B4_9',
+    hashes: [
+      '5eb04d434be7e58f69fc20de6a6588bf4cdf81607324fe1edee33cfc62814116',
+    ],
+  },
+  {
     code: 'B7_7',
     hashes: [
       'cf8a3505088b33a36d8791ec01764604f051b3b539345a2de9c05763ce90939b',
@@ -269,6 +275,12 @@ const answers = [
     code: 'R6_7',
     hashes: [
       'f49b0b8656fc335147240f5a464e024abe98bc87bc1a5d40f816625ed512257e',
+    ],
+  },
+  {
+    code: 'R6_2_8_4',
+    hashes: [
+      '407008e60ca7dcf8dcde22bf7191ef2f0d0ec8e28dd250fa3ea3f292d03448d0',
     ],
   },
   {
