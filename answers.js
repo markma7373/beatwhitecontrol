@@ -162,6 +162,13 @@ const answers = [
     ],
   },
   {
+    code: 'U8_2_7',
+    hashes: [
+      'c23d2d12fe602c791907dc90d96810d5811ce75705dfde88b88909c32e40b742',
+      '8a5b5aba4924121aaa19222206468a7749952655aff5d57e9f6cb1fe5c10bfd9',
+    ],
+  },
+  {
     code: 'U2_8_3_6',
     hashes: [
       '41207f70053419d2a0922763a2466ef3ce8334d4a1645b9c8300cde8206866d7',
