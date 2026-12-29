@@ -1,17 +1,21 @@
-# Beat Nacatl Pariah
+# Beat White Control
 
-Beat Nacatl Pariah is a Magic: The Gathering Three Card Blind (3CB) puzzle.
-Build a deck with two copies of Lotus Petal and a third card of your choice.
-Your deck must beat two copies of Lotus Petal and Ajani, Nacatl Pariah
+Beat White Control is a Magic: The Gathering Three Card Blind (3CB) puzzle.
+Your opponent plays Black Lotus, Elite Spellbinder, and Solitude.
+You have Black Lotus and City of Traitors. Choose a third card that wins
 both on the play and on the draw for a 6–0 (WW) result.
-[Play on GitHub Pages](https://buffalobill-taiwan.github.io/beatpariah/)
+
+[Play Beat White Control](https://markma7373.github.io/beatwhitecontrol/)
 
 ## How to play
 
-Enter a card name and press **Check**, or select a Scryfall suggestion to check
-it immediately. Each answer accepts its English name and any Traditional Chinese
-or Japanese names included in the puzzle. Your browser saves solved answers in
-local storage. Use **Reset progress** to start over.
+Enter an English card name and press **Check**, or select a Scryfall suggestion
+to check it immediately. For double-faced answers, you can enter the front
+name or the full name with both faces. Hints use only the front name.
+
+Your browser saves solved answers locally under `beatwhitecontrol:solved:v1`.
+Use **Reset progress** to start over. You can also share your progress as
+text or download an image named `beatwhitecontrol-progress.png`.
 
 The [Rules](rule.html) show the two decks. The [Notes](note.html) explain the
 answer hints and how progress is saved.
