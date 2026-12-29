@@ -2,13 +2,6 @@
 // The first SHA-256 hash identifies the answer in saved progress.
 const answers = [
   {
-    code: 'W6_6_6',
-    hashes: [
-      'e1bdc51ab1d1b56f9079c63fbdb9eac41ed7fd4e3dee544cb46ae527c1b874d2',
-      'e5a62ae13021b6916ccfbdb546c17014dd06dab57ab5a304b7443293702e7beb',
-    ],
-  },
-  {
     code: 'W11_2_3_5',
     hashes: [
       '2d05ab9095fe46158e10551287977a05c9f5cd7df1995019c23a4ca7157c2f42',
