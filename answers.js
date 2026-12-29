@@ -8,6 +8,12 @@ const answers = [
     ],
   },
   {
+    code: 'W7_3_5_4',
+    hashes: [
+      '0e020603920344d70dd9138ebd2d4436f1cf02db7ac8ac5c1870f0800cdf4b1f',
+    ],
+  },
+  {
     code: 'W5_7',
     hashes: [
       'a2fdd4759131892a43db68c86efdfe1ba505b2c47b74e8fcb62fa23f821cea3e',
@@ -281,6 +287,12 @@ const answers = [
     code: 'R7_10',
     hashes: [
       '62cc919067108a8374aa56aacc5f47f41f0c1978c49f4a34e6ffa41313e281f5',
+    ],
+  },
+  {
+    code: 'R7_5_2_4',
+    hashes: [
+      '36c0a3049d548ab628ec8e72dce2e2ecc46aaf70f61da66050fb0eb12284d4a0',
     ],
   },
   {
