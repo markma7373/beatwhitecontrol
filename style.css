@@ -241,11 +241,18 @@ button:enabled:hover {
   text-align: left;
 }
 
+#answers .status-with-symbol {
+  display: grid;
+  grid-template-columns: max-content minmax(2.3em, 1fr);
+  align-items: center;
+  /* Extend the second track to the start of the card text across both cell paddings. */
+  margin-inline-end: calc(-2 * var(--cell-padding));
+}
+
 #answers .universe-symbol {
+  justify-self: center;
   height: 1.15em;
   width: auto;
-  vertical-align: middle;
-  margin-inline-end: 0.4em;
 }
 
 #answers .answer-reveal {
@@ -282,7 +289,8 @@ button:enabled:hover {
 
 th,
 td {
-  padding: 0.625rem clamp(0.25rem, 2vw, 0.625rem);
+  --cell-padding: clamp(0.25rem, 2vw, 0.625rem);
+  padding: 0.625rem var(--cell-padding);
   border-bottom: 1px solid var(--divider);
   overflow-wrap: anywhere;
 }

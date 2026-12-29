@@ -155,17 +155,21 @@ const rows = answers.map(({ code, hashes, unIverse }) => {
   row.insertCell().textContent = code;
   const status = document.createElement('span');
   status.setAttribute('role', 'img');
-  row.insertCell().append(status);
-  const nameCell = row.insertCell();
+  const statusCell = row.insertCell();
+
   if (unIverse) {
     const symbol = document.createElement('img');
     symbol.src = './img/Unglued.png';
     symbol.alt = 'Un-iverse';
     symbol.className = 'universe-symbol';
-    nameCell.append(symbol);
+    const group = document.createElement('div');
+    group.className = 'status-with-symbol';
+    group.append(status, symbol);
+    statusCell.append(group);
+  } else {
+    statusCell.append(status);
   }
-  const name = document.createElement('span');
-  nameCell.append(name);
+  const name = row.insertCell();
   const wordLengths = code.match(/\d+/g);
   const mask = wordLengths.map((length) => '*'.repeat(Number(length))).join(' ');
   return { id: hashes[0], row, status, name, mask, revealFrame: null };
