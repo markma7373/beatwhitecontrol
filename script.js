@@ -149,14 +149,23 @@ guess.addEventListener('keydown', (event) => {
   }
 });
 
-const rows = answers.map(({ code, hashes }) => {
+const rows = answers.map(({ code, hashes, unIverse }) => {
   const row = answerBody.insertRow();
   row.dataset.cardColor = code[0];
   row.insertCell().textContent = code;
   const status = document.createElement('span');
   status.setAttribute('role', 'img');
   row.insertCell().append(status);
-  const name = row.insertCell();
+  const nameCell = row.insertCell();
+  if (unIverse) {
+    const symbol = document.createElement('img');
+    symbol.src = './img/Unglued.png';
+    symbol.alt = 'Un-iverse';
+    symbol.className = 'universe-symbol';
+    nameCell.append(symbol);
+  }
+  const name = document.createElement('span');
+  nameCell.append(name);
   const wordLengths = code.match(/\d+/g);
   const mask = wordLengths.map((length) => '*'.repeat(Number(length))).join(' ');
   return { id: hashes[0], row, status, name, mask, revealFrame: null };

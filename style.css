@@ -241,6 +241,13 @@ button:enabled:hover {
   text-align: left;
 }
 
+#answers .universe-symbol {
+  height: 1.15em;
+  width: auto;
+  vertical-align: middle;
+  margin-inline-end: 0.4em;
+}
+
 #answers .answer-reveal {
   position: relative;
 }
