@@ -340,6 +340,12 @@ const answers = [
     ],
   },
   {
+    code: 'G5_3_5_6',
+    hashes: [
+      '8e2bdc6fe2b71df0fc732bd9b3884e488249ff159c8481b2a0225d8eb24dcff8',
+    ],
+  },
+  {
     code: 'G9_6',
     hashes: [
       '7107c44f41781e10bd9670c91f775110a3dd2231dbb56dad8a9a2be2ae4125f1',
